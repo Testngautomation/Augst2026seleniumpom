@@ -1,7 +1,9 @@
 package com.qa.opencart.tests;
 
+import org.openqa.selenium.By;
+
 public class AccountPage {
-	int a=10;
+	private By cart = By.id("cart");
 	
 	public void acctPage() {
 		System.out.println("Test branch");
